@@ -1,115 +1,138 @@
 {
-  "updated_at": "2026-11-23T05:25:47+00:00",
+  "updated_at": "2026-11-30T05:52:54+00:00",
   "wallets": [
     {
-      "address": "FCKMi2xPQFKsviofzP6jaoQsaE9xq72o8MbXnGWM1HD3",
-      "snapshot_date": "2026-11-23T13:25:19+08:00",
+      "address": "EcBMeQLu3NXJN9i2TzcTEdh2F7Ar5j8G6yaqTsXvhjs2",
+      "snapshot_date": "2026-11-30T13:52:29+08:00",
       "tokens": [
         {
           "symbol": "SOL",
-          "value_usd": 662.4475119392079,
-          "pct": 75.95998391610672
-        },
-        {
-          "symbol": "USDC",
-          "value_usd": 126.2253960667954,
-          "pct": 14.473718871658873
-        },
-        {
-          "symbol": "SOL",
-          "value_usd": 83.13719258222089,
-          "pct": 9.532981402389654
-        },
-        {
-          "symbol": "ANTHROPIC",
-          "value_usd": 0.015058628053774496,
-          "pct": 0.0017267075868620885
-        },
-        {
-          "symbol": "GIFTER",
-          "value_usd": 0.005193669064766818,
-          "pct": 0.000595535512648242
+          "value_usd": 0.6167604270158331,
+          "pct": 100.0115095139835
         }
       ]
-    },
-    {
-      "address": "HBFVxD6eJra8kGWLJkkzHuyMhy1Qzfn6Pi92ccF2y6YD",
-      "snapshot_date": "2026-11-23T13:25:21+08:00",
-      "tokens": []
-    },
-    {
-      "address": "kzr9H1kLp23UYPVa7PZw6FLNRWzNEfco4gLcuwkEQtg",
-      "snapshot_date": "2026-11-23T13:25:23+08:00",
-      "tokens": [
-        {
-          "symbol": "SOL",
-          "value_usd": 0.715596461843634,
-          "pct": 100.01567708678253
-        }
-      ]
-    },
-    {
-      "address": "2jwR2gbmJ2es1qofqudfQbLDnPTQmtkoPNzPeax2VM2R",
-      "snapshot_date": "2026-11-23T13:25:26+08:00",
-      "tokens": []
-    },
-    {
-      "address": "2UQDJyt9xm528Z8p187RUo3mizU6ihJKarMHa3GGpVkd",
-      "snapshot_date": "2026-11-23T13:25:29+08:00",
-      "tokens": []
-    },
-    {
-      "address": "5sXuJkkaWRBGoeHwkS6QpmMNDcc535fyrAikY6KoWNFi",
-      "snapshot_date": "2026-11-23T13:25:32+08:00",
-      "tokens": [
-        {
-          "symbol": "VICE 6",
-          "value_usd": 1.5961697102912875e-09,
-          "pct": 100.0
-        }
-      ]
-    },
-    {
-      "address": "59tf5uGbWYByG4w4wAB66emX2DYgESL7mWDByaDwx5LW",
-      "snapshot_date": "2026-11-23T13:25:34+08:00",
-      "tokens": []
     },
     {
       "address": "Cx6oCS46dDqJH3aHikveBomDSchstJtR4HbrxVPHhcas",
-      "snapshot_date": "2026-11-23T13:25:36+08:00",
+      "snapshot_date": "2026-11-30T13:52:31+08:00",
       "tokens": [
         {
           "symbol": "USDC",
-          "value_usd": 2.61436251160293,
-          "pct": 53.22393064311748
+          "value_usd": 2.44514625446,
+          "pct": 51.87868935923166
         },
         {
           "symbol": "SOL",
-          "value_usd": 1.763870411395877,
-          "pct": 35.90937217884946
+          "value_usd": 1.7341069306267958,
+          "pct": 36.79256183779739
         },
         {
           "symbol": "USDT",
-          "value_usd": 0.5332387169307915,
-          "pct": 10.855824454409069
+          "value_usd": 0.5334163666571703,
+          "pct": 11.317499693305178
+        },
+        {
+          "symbol": "Snowball",
+          "value_usd": 0.00035069759162532677,
+          "pct": 0.007440753853384127
         }
       ]
     },
     {
-      "address": "6rraVKzUkTn44TSs7d3xY4fxmADKCqsz9sDJEnshFkum",
-      "snapshot_date": "2026-11-23T13:25:38+08:00",
-      "tokens": []
-    },
-    {
-      "address": "Uvo4PgKrGcdtLKYsLNextkPqTkZpaSQmeDCJKd3WaRP",
-      "snapshot_date": "2026-11-23T13:25:43+08:00",
+      "address": "6NnDKTo5G3xM4TWpk1SnA2Gmr8WDCXKVFcLfrAhAV6b",
+      "snapshot_date": "2026-11-30T13:52:33+08:00",
       "tokens": [
         {
-          "symbol": "DCTY",
-          "value_usd": 1.361496656687858e-09,
+          "symbol": "SOL",
+          "value_usd": 0.06400733001384087,
+          "pct": 100.0022866739739
+        }
+      ]
+    },
+    {
+      "address": "3yX2SzUEARD1LLJpddVGAgvD8Le3ZouocJBwXVkWdXSi",
+      "snapshot_date": "2026-11-30T13:52:36+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 2.9808616219761377,
+          "pct": 99.94519417386367
+        },
+        {
+          "symbol": "Snowball",
+          "value_usd": 0.001063851342188167,
+          "pct": 0.035669830556117305
+        },
+        {
+          "symbol": "USDC",
+          "value_usd": 0.00063889137,
+          "pct": 0.021421364064637193
+        }
+      ]
+    },
+    {
+      "address": "BouPgzYd6KaNorzVKjMQ1WzvFUhqqmbBjYmKcdEZh7XX",
+      "snapshot_date": "2026-11-30T13:52:38+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 1.343294368979461,
           "pct": 100.0
         }
       ]
+    },
+    {
+      "address": "nq9qZzM378MfX3qvPK5X6jdGoeSjPbjDzHAajUUBBxf",
+      "snapshot_date": "2026-11-30T13:52:40+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 0.10693560472206814,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "address": "47JpnUQ7vKrfH6t6QKSScmtFpE4TnvKDtZ4eZ4qgMRyb",
+      "snapshot_date": "2026-11-30T13:52:42+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 2.8422420837021907,
+          "pct": 93.40863879329123
+        },
+        {
+          "symbol": "USDC",
+          "value_usd": 0.19995300221,
+          "pct": 6.57133953021331
+        },
+        {
+          "symbol": "USDT",
+          "value_usd": 0.0006742117584705078,
+          "pct": 0.022157578687009582
+        }
+      ]
+    },
+    {
+      "address": "7TJJKk9Zhsbn5hNpvQj25f6iDu5hWRt3oJoYuE95iwrS",
+      "snapshot_date": "2026-11-30T13:52:45+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 1.8030832991805794,
+          "pct": 99.97455096217372
+        }
+      ]
+    },
+    {
+      "address": "8RvKBkfncKpiVwLC2qfWxHMi6ECBc6Qu6G5sWaQyox7N",
+      "snapshot_date": "2026-11-30T13:52:47+08:00",
+      "tokens": []
+    },
+    {
+      "address": "8XwXmVfFGFJDs9yv1mYTrXU615FXiK6D8C3p4EspiZa3",
+      "snapshot_date": "2026-11-30T13:52:49+08:00",
+      "tokens": []
     }
   ]
 }
