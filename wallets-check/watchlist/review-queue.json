@@ -228,5 +228,15 @@
     "old_hash": "4fbb4ff57ce36837a7a0cab40329323b63ac23cf5cf30f3ec7eff39e968c5226",
     "new_hash": "f18e011d4609978b7865ac7902976888e0a356e8257cca24cba09fc582defdca",
     "status": "pending"
+  },
+  {
+    "time": "2026-12-01T01:51:51+00:00",
+    "wallet_id": "jupiter",
+    "dimension": "swap_fee",
+    "url": "https://docs.jup.ag/user-docs/global/mobile/fees.md",
+    "summary": " ## Sends\n-Jupiter charges no protocol fee on sends; standard Solana transaction fees apply.\n+Jupiter charges no protocol fee on a standard send; Solana transaction fees apply.\n+A Confidential send, in beta, costs a \\$25 processing fee, paid in the token you send, which covers administrative and operating costs and the network fee. A variable routing fee, the price spread of the two token swaps made along the route, is taken from what the recipient gets. See Confidential send.\n **Gasless Send:**",
+    "old_hash": "6fac11e35b58e5b4b26ae984dbb17b89e83bb2ec4bcd7dc2f5564db9e81baec9",
+    "new_hash": "b4c4faad905ceeaf4f2cd5c36bf3a6c244a774be670407900a34437a5f966be9",
+    "status": "pending"
   }
 ]
