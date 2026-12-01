@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "cohort": "watchlist",
-  "started_at": "2026-12-01T01:51:51+00:00",
-  "last_check": "2026-12-01T01:52:36+00:00",
+  "started_at": "2026-12-01T19:08:08+00:00",
+  "last_check": "2026-12-01T19:08:49+00:00",
   "last_success": "2026-11-28T03:53:05+00:00",
   "expected": 14,
   "configured": 11,
   "checked": 9,
   "failed": 2,
   "skipped": 3,
-  "changed": 1,
+  "changed": 0,
   "baselined": 0,
   "schedule": {
     "enabled": true,
     "provider": "github_actions",
     "cron": "7 * * * *",
     "interval_minutes": 60,
-    "run_url": "https://github.com/kkweb3345678/trader-leaderboard/actions/runs/46556487667"
+    "run_url": "https://github.com/kkweb3345678/trader-leaderboard/actions/runs/46722537349"
   },
   "results": [
     {
@@ -52,14 +52,14 @@
       "dimension": "rewards",
       "url": "https://help.zerion.io/en/articles/15214295-what-happens-to-xp-and-levels-after-zer%CE%B8-network-shuts-down",
       "status": "failed",
-      "error": "invalid_source_url"
+      "error": "http_404"
     },
     {
       "wallet_id": "zerion",
       "dimension": "swap_fee",
       "url": "https://help.zerion.io/en/articles/4813752-understanding-fees-on-zerion",
       "status": "failed",
-      "error": "invalid_source_url"
+      "error": "unexpected_article_content"
     },
     {
       "wallet_id": "base",
@@ -96,7 +96,7 @@
       "wallet_id": "jupiter",
       "dimension": "swap_fee",
       "url": "https://docs.jup.ag/user-docs/global/mobile/fees.md",
-      "status": "changed",
+      "status": "unchanged",
       "final_url": "https://docs.jup.ag/user-docs/global/mobile/fees.md"
     },
     {
