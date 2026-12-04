@@ -269,20 +269,17 @@ Report a token or collectible as spam
 Changing swap settings cannot remove a token’s contract restrictions.
 Watch-only address
 #
-If your wallet became watch-only after Phantom was restored from a device backup, your sign-in session may have expired.
-Before resetting, make sure you have the credentials to restore every wallet you use:
-Access to the original Google or Apple account and your four-digit PIN, if you set one before.
-Each recovery phrase you use.
-Each separately imported private key.
-Then restore access:
-Go to
-Settings > Security & Privacy > Reset App
-. If you can’t access this option, uninstall Phantom and download it again.
-Restore your wallet using its original sign-in method or backup. See
-Sign in to or import an existing wallet into Phantom
+A wallet restored from a device backup may have an expired sign-in session.
+Before resetting, confirm that you have the original Google or Apple sign-in and PIN if required, every recovery phrase and each separately imported private key needed to restore your wallets.
+Follow
+Reset your Phantom app
 .
-Import any additional wallets separately.
-Resetting clears Phantom’s local data. It doesn’t delete your wallets or funds.
+Restore the same wallet
+with its original method or backup.
+Import additional wallets separately.
+If you can't access
+Reset App
+, reinstall Phantom only after checking those backups. Resetting or reinstalling clears local wallet data. It does not delete onchain funds.
 See also
 #
 Understanding gasless transactions on Solana

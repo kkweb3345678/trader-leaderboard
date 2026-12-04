@@ -284,5 +284,15 @@
     "old_hash": "3439d12c1d639611640725b27b232dd65dccba5edbbf1e87524a88ed0de91627",
     "new_hash": "0f97e269a505ac7932b351dd3952b3e455f72218405833daad5bd52f1e22b71e",
     "status": "pending"
+  },
+  {
+    "time": "2026-12-04T09:37:21+00:00",
+    "wallet_id": "phantom",
+    "dimension": "swap_fee",
+    "url": "https://help.phantom.com/articles/5985106844435",
+    "summary": " #\n-If your wallet became watch-only after Phantom was restored from a device backup, your sign-in session may have expired.\n-Before resetting, make sure you have the credentials to restore every wallet you use:\n-Access to the original Google or Apple account and your four-digit PIN, if you set one before.\n-Each recovery phrase you use.\n-Each separately imported private key.\n-Then restore access:\n-Go to\n-Settings > Security & Privacy > Reset App\n-. If you can’t access this option, uninstall Phan",
+    "old_hash": "0f97e269a505ac7932b351dd3952b3e455f72218405833daad5bd52f1e22b71e",
+    "new_hash": "f3e870375b48b31dbcb178d0ed3f53e50f732492f00865cc25e5a1e65479c297",
+    "status": "pending"
   }
 ]
