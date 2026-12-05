@@ -238,5 +238,15 @@
     "old_hash": "6fac11e35b58e5b4b26ae984dbb17b89e83bb2ec4bcd7dc2f5564db9e81baec9",
     "new_hash": "b4c4faad905ceeaf4f2cd5c36bf3a6c244a774be670407900a34437a5f966be9",
     "status": "pending"
+  },
+  {
+    "time": "2026-12-05T01:45:50+00:00",
+    "wallet_id": "jupiter",
+    "dimension": "swap_fee",
+    "url": "https://docs.jup.ag/user-docs/global/mobile/fees.md",
+    "summary": " ## Sends\n-Jupiter charges no protocol fee on a standard send; Solana transaction fees apply.\n+Jupiter charges no protocol fee on a standard send; Solana transaction fees apply. Sends to other networks and to a bank have their own fees: see Send to another network and Send to bank.\n A Confidential send, in beta, costs a \\$25 processing fee, paid in the token you send, which covers administrative and operating costs and the network fee. A variable routing fee, the price spread of the two token sw",
+    "old_hash": "b4c4faad905ceeaf4f2cd5c36bf3a6c244a774be670407900a34437a5f966be9",
+    "new_hash": "172748c303be28c4499c974b03825d7b8e72b602c50fdcc321952ba4636a5cef",
+    "status": "pending"
   }
 ]
