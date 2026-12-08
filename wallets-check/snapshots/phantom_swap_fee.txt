@@ -192,6 +192,12 @@ Why less BTC is available to sell
 When you sell or swap Bitcoin, Phantom sets aside part of your BTC balance to cover the estimated Bitcoin network fee. This reduces the amount available to sell compared with your total BTC balance.
 The amount set aside varies with the estimated network fee. You pay the network fee in BTC in addition to the BTC you swap. Phantom does not receive this network fee.
 Review the available amount and network fee before confirming. If you manually enter an amount close to your total balance and cannot get a quote, try a smaller amount that leaves enough BTC for the fee.
+If you can’t swap Bitcoin while a transaction is pending
+#
+If Phantom says a Bitcoin transaction is pending when you try to swap BTC, wait for the earlier transaction to confirm. Then try the swap again.
+If the earlier transaction stays pending, see
+Fix a stuck or pending Bitcoin transaction in Phantom
+.
 “Insufficient funds” or “Not enough SOL/ETH/POL”
 #
 You may have enough of the token you want to swap but not enough of the network’s native token to pay the transaction fee.
@@ -248,7 +254,14 @@ Destination transaction completed. Tokens are missing in Phantom.
 Check the destination account and network, then close and reopen Phantom.
 Source transaction completed. Bridge is stalled or failed.
 Contact Phantom Support.
-If you cannot determine the swap’s status, contact Phantom Support before retrying. Phantom Support cannot reverse a bridge transaction or force completion, but can investigate and escalate to the relevant provider.
+If you cannot determine the swap’s status, contact Phantom Support before retrying.
+Cash was deducted, but BTC hasn’t arrived
+#
+When you buy Bitcoin with your Cash balance, Cash is deducted immediately. BTC delivery requires processing and confirmation on the Bitcoin network, so the two balances may not update at the same time.
+A successful CASH transaction on Solana confirms the Cash debit. It does not confirm that BTC has reached your Bitcoin wallet.
+To check the swap’s progress, see
+Cross-chain swap stuck or taking a long time
+.
 A token ended up in your Cash account
 #
 An unsupported Solana token sent to your Cash address may not appear in your Cash balance.
@@ -280,8 +293,3 @@ Import additional wallets separately.
 If you can't access
 Reset App
 , reinstall Phantom only after checking those backups. Resetting or reinstalling clears local wallet data. It does not delete onchain funds.
-See also
-#
-Understanding gasless transactions on Solana
-Understanding gasless EVM transactions
-Unable to swap a token due to low liquidity

@@ -294,5 +294,15 @@
     "old_hash": "0f97e269a505ac7932b351dd3952b3e455f72218405833daad5bd52f1e22b71e",
     "new_hash": "f3e870375b48b31dbcb178d0ed3f53e50f732492f00865cc25e5a1e65479c297",
     "status": "pending"
+  },
+  {
+    "time": "2026-12-08T13:06:05+00:00",
+    "wallet_id": "phantom",
+    "dimension": "swap_fee",
+    "url": "https://help.phantom.com/articles/5985106844435",
+    "summary": " Review the available amount and network fee before confirming. If you manually enter an amount close to your total balance and cannot get a quote, try a smaller amount that leaves enough BTC for the fee.\n+If you can’t swap Bitcoin while a transaction is pending\n+#\n+If Phantom says a Bitcoin transaction is pending when you try to swap BTC, wait for the earlier transaction to confirm. Then try the swap again.\n+If the earlier transaction stays pending, see\n+Fix a stuck or pending Bitcoin transacti",
+    "old_hash": "f3e870375b48b31dbcb178d0ed3f53e50f732492f00865cc25e5a1e65479c297",
+    "new_hash": "7c800a57d6de1859400c6c423dd8c4962739f50c50e265489ee1dad4511f36aa",
+    "status": "pending"
   }
 ]
