@@ -3,7 +3,7 @@
 This page recaps every fee that applies when using Jupiter Mobile, with links to each product's detailed fee documentation.
 ## Sends
 Jupiter charges no protocol fee on a standard send; Solana transaction fees apply. Sends to other networks and to a bank have their own fees: see Send to another network and Send to bank.
-A Confidential send, in beta, costs a \$25 processing fee, paid in the token you send, which covers administrative and operating costs and the network fee. A variable routing fee, the price spread of the two token swaps made along the route, is taken from what the recipient gets. See Confidential send.
+A Confidential send, in beta, has no processing fee, and Jupiter pays its network fee. A variable routing fee, the price spread of the two token swaps made along the route, is taken from what the recipient gets. See Confidential send.
 **Gasless Send:** when you don't have enough SOL to cover transaction fees, Jupiter pays them for you and recovers the equivalent value from the transfer; there is no extra fee. The amount is fixed, based on the SOL costs Jupiter covers, not a percentage of the transfer, so larger transfers see a lower effective percentage. Gasless is only available when this amount stays within 10% of the transfer. See Funding & Sending for details.
 ## Swaps (Native App)
 Jupiter Mobile applies its own fee schedule to swaps placed natively in the app. The fee depends on the token pair (bps stands for basis points; 1 bps = 0.01%):
