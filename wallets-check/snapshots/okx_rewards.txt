@@ -2,13 +2,12 @@ What is OKX Boost?
 OKX Boost is a product designed to connect high-quality on-chain projects with real users. It gives OKX DEX aggregator users early access to innovative on-chain projects, while helping projects gain genuine user participation and exposure.
 OKX Boost integrates several previous OKX Wallet activity products, including Giveaway, Cryptopedia, and Trading Arena, and introduces the following core activity modes:
 X Launch
-:
-OKX DEX aggregator users can share rewards based on their on-chain trading activity.
+: OKX DEX aggregator users can share rewards based on their on-chain trading activity.
 X Campaign
-:
-Popular projects periodically host trading competitions on OKX Wallet, where top-ranked participants can share the prize pool.
+: Popular projects periodically host trading competitions on OKX Wallet, where top-ranked participants can share the prize pool.
 X Liquidity
 : Earn rewards by participating in liquidity provider events or staking events on X Layer
+. Some events offer fixed-rate staking. Check the event page for details.
 How do I access the Boost page?
 On the Web
 : Select
@@ -56,6 +55,7 @@ The final list of winners will be announced within 3 business days after the cam
 How do I join an X Liquidity campaign?
 How to join.
 The eligible assets and the campaign start and end times are announced at the start of each campaign. If you're joining for the first time, deposit or stake through OKX Wallet. Deposits or stakes made through other websites or platforms don't qualify for rewards. If you already hold an eligible position, you're enrolled automatically and don't need to do anything else.
+Fixed-rate staking is an exception: even if you already have an eligible stake, you must select “Join” on the current event page.
 Reward distribution.
 Rewards are calculated hourly and distributed based on your share of contribution. The larger your share, the more rewards you receive.
 Single-token staking
@@ -65,6 +65,26 @@ Liquidity provision
 Check the campaign rules for details.
 Are X Liquidity rewards distributed automatically?
 Rewards are not distributed automatically. Go to the Rewards Center or the DeFi assets page to claim your rewards during the claim window. Check the event page for each reward's claim start time and deadline. A small network fee applies when you claim. Unclaimed rewards expire at their deadlines and cannot be reissued.
+To claim Bonus APY from fixed-rate staking, use the event page. See “Fixed-rate staking” below.
+Fixed-rate staking
+What is fixed-rate staking?
+Fixed-rate staking is a feature on X Liquidity. Eligible users can stake designated tokens. The base APY consists of Aave yield and OKX Bonus, if available. Each hour, the Bonus APY is calculated using the previous hour’s base APY. If the base APY is below the fixed APY shown for the event, the Bonus APY covers the difference. If the base APY reaches or exceeds it, no additional Bonus APY is distributed. Each event opens separately with a limited quota on a first-come, first-served basis and may end early once all available rewards are distributed. Check the event details page for the APY, quota, and event period.
+How do I join a fixed-rate staking event?
+If you’re eligible, select “Join” on the event page and stake the designated tokens on X Layer. If you already have an eligible onchain stake, you don’t need to unstake or stake again, but you won’t be enrolled automatically. Rewards start accruing once you successfully join. You must join each event separately.
+What are the eligibility requirements for fixed-rate staking?
+We update your OKX DEX trading volume every hour using a rolling 30-day window (30 × 24 hours, including today). Trades between two Group1 tokens or two Others tokens, and trades in designated X Trade or X Launch pairs during the respective events, don’t count. Check the event details page for the applicable threshold and token categories.
+How is my staking quota calculated?
+OKX Wallet takes three random snapshots each hour and uses their average to calculate your net staked amount: the value of your onchain staked assets minus the value of your outstanding borrows. Your Bonus APY quota is the lowest of your net staked amount, your personal limit, and the event’s remaining quota. Any amount above this quota can still earn Aave yield but won’t earn Bonus APY. OKX Bonus, if available, follows the single-token staking event rules. Quota is allocated on a first-come, first-served basis. Because onchain data may be delayed, successfully staking doesn’t guarantee a quota. Check the final allocation.For example, if your personal limit is 10,000 USDT, you stake 12,000 USDT and borrow 1,000 USDT, your net staked amount is 11,000 USDT. If enough event quota remains, 10,000 USDT can earn Bonus APY. The remaining 1,000 USDT can still earn Aave yield but not Bonus APY.
+What happens if I’m no longer eligible after joining?
+Eligibility is checked hourly. While you’re ineligible, Bonus APY is paused and your allocated quota is reserved for 72 hours. If you qualify again within 72 hours, Bonus APY resumes automatically from the next reward period without rejoining. After 72 hours, your quota is released. If you qualify again later, your quota is reallocated based on the event’s remaining quota.
+When is the Bonus APY distributed?
+Bonus APY is calculated at the end of each hour and distributed during the following hour. Calculation may be delayed. For example, rewards for 15:00–16:00 UTC are distributed between 16:00 and 17:00 UTC.
+How do I claim my fixed-rate staking rewards?
+During the claim period, select “Claim” on the event page to claim your Bonus APY. Rewards accumulate automatically, so you can claim them together before the deadline. You receive your Aave yield when you unstake. Claim OKX Bonus, if available, according to the single-token staking event rules.
+How do I unstake my tokens?
+Select “Unstake” to redeem your staked tokens at any time. A small network fee applies. Unstaked tokens are no longer included in reward calculations.
+Will I keep earning the fixed APY if I leave my tokens staked after the event ends?
+You won’t earn more Bonus APY from the event after it ends. Tokens you leave staked remain in the protocol and continue to earn protocol yield, such as Aave yield. To earn rewards in a later event using your existing stake, select “Join” on the new event page.
 Can I still join Boost activities or claim rewards after disconnecting my wallet?
 No. Once you disconnect your wallet, it’s no longer part of the OKX DEX ecosystem. You won’t be able to join Boost activities or claim any unclaimed rewards.
 How does the platform handle suspicious trading activity?

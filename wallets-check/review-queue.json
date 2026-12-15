@@ -314,5 +314,15 @@
     "old_hash": "8f14da6790fa3badeeb906bc66099e41770c400a2f85909eea1f0b1cdc804876",
     "new_hash": "4fb04fee2add953a254353f7656a0e76baa26ebbdf4d5831eae626eec410202f",
     "status": "pending"
+  },
+  {
+    "time": "2026-12-15T12:36:44+00:00",
+    "wallet_id": "okx",
+    "dimension": "rewards",
+    "url": "https://web3.okx.com/help/what-is-okx-boost",
+    "summary": " X Launch\n-:\n-OKX DEX aggregator users can share rewards based on their on-chain trading activity.\n+: OKX DEX aggregator users can share rewards based on their on-chain trading activity.\n X Campaign\n-:\n-Popular projects periodically host trading competitions on OKX Wallet, where top-ranked participants can share the prize pool.\n+: Popular projects periodically host trading competitions on OKX Wallet, where top-ranked participants can share the prize pool.\n X Liquidity\n : Earn rewards by particip",
+    "old_hash": "4fb04fee2add953a254353f7656a0e76baa26ebbdf4d5831eae626eec410202f",
+    "new_hash": "5fd6cd6fc847e2251330267f732d4702e3c715c0f32e74ea090347fa6fdd10dd",
+    "status": "pending"
   }
 ]
