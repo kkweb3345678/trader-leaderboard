@@ -324,5 +324,15 @@
     "old_hash": "4fb04fee2add953a254353f7656a0e76baa26ebbdf4d5831eae626eec410202f",
     "new_hash": "5fd6cd6fc847e2251330267f732d4702e3c715c0f32e74ea090347fa6fdd10dd",
     "status": "pending"
+  },
+  {
+    "time": "2026-12-17T12:52:13+00:00",
+    "wallet_id": "phantom",
+    "dimension": "swap_fee",
+    "url": "https://help.phantom.com/articles/5985106844435",
+    "summary": " Swap tokens in Phantom\n-Swapping lets you trade one token for another across supported networks in Phantom. Phantom automatically performs a same-network swap or a\n+You can swap one token for another in the Phantom mobile app or browser extension.\n+Choose what you want to spend and what you want to receive. You can stay on the same network or swap across networks. For example, if you use SOL on Solana to buy BTC on Bitcoin, Phantom makes a\n cross-chain swap\n-, depending on the tokens you choose",
+    "old_hash": "7c800a57d6de1859400c6c423dd8c4962739f50c50e265489ee1dad4511f36aa",
+    "new_hash": "9c9dfe0fd676e7dff84faea47ed3b376848bada5505d9a6f8ab4da1b30061a34",
+    "status": "pending"
   }
 ]

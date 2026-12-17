@@ -1,285 +1,202 @@
 Swap tokens in Phantom
-Swapping lets you trade one token for another across supported networks in Phantom. Phantom automatically performs a same-network swap or a
+You can swap one token for another in the Phantom mobile app or browser extension.
+Choose what you want to spend and what you want to receive. You can stay on the same network or swap across networks. For example, if you use SOL on Solana to buy BTC on Bitcoin, Phantom makes a
 cross-chain swap
-, depending on the tokens you choose.
-What you need
+. This can take longer and cost more.
+Check both tokens and their networks before you confirm. Once your swap goes through, you can’t reverse it.
+Before you start
 #
-Choose the token and network you intend to use. Tokens with the same name or ticker can be different assets. For how to find a specific token, see
-Search for a specific token in Phantom
-.
-You need a supported payment balance and enough native tokens to cover network fees unless a gasless option is available. Check the amount you will receive and the fees before confirming.
+If two tokens have the same name or symbol,
+search by contract address
+using an address from a source you trust.
+Leave enough of the network’s native token to pay the
+network fee
+. For example, you’ll usually need SOL on Solana. If your swap is gasless, you don’t need to hold the native token for the fee.
 Mobile app
 #
-To buy one token with another, follow these steps:
-Open the token you want to buy.
-Tap
+You can start with either token. To swap SOL for USDC, for example, you can sell SOL or buy USDC with SOL.
+Open the token you want to buy or sell.
+To buy, tap
 Buy
 ,
 Buy More
-, or
-Trade
->
-Buy
-.
-On the trade details screen, tap the payment selector above the number pad and choose the token you want to pay with.
-Enter the amount.
-Check the token you’re buying, the amount you're spending, and the amount you’re quoted to receive on this screen. Leave
-Market
-selected at the top for a one-time buy.
-Tap the information
-(i)
-icon next to the quote to open
-Details
-. Review
-Pricing
-,
-Price Impact
-, and
-Fee
-. To change available settings, tap
-Slippage
 or
-Provider
-. See
-swap settings
-.
-Close
-Details
-, then drag
-Slide to buy
-to the right to confirm.
-To schedule eligible Solana buys instead, tap
+Trade > Buy
+. Choose the token you want to pay with or select
+Cash
+. If you see
 Market
-at the top of the trade details screen and choose
-Recurring
-. See
-Set up recurring buys
-.
-To sell one token for another, follow these steps:
-Open a token you hold.
-Tap
+, leave it selected to buy once.
+To sell, tap
 Sell
 or
 Trade > Sell
-.
-On the trade details screen, choose the token you want to receive.
-Enter the amount.
-Check the token you’re selling, the amount you're selling, and the amount you’re quoted to receive on this screen.
-Tap the information
-(i)
-icon next to the quote to open
-Details
-. Review
-Pricing
-,
-Price Impact
-, and
-Fee
-. To change available settings, tap
-Slippage
-or
-Provider
-. See
-swap settings
-.
-Close
-Details
-, then drag the confirmation slider to the right to confirm the sale.
-After the transaction confirms, tokens appear in your portfolio.
+. Choose the token you want to receive.
+Enter the amount you want to spend or sell.
+Review the estimated amount you’ll receive, the fees and the price impact.
+Confirm the swap.
+Buy SOL with USDC (left) or sell SOL for USDC (right).
 Buy tokens with your Cash account
 #
-You can buy tokens across supported networks using your Cash balance.
-Open the token you want to buy.
-Tap
-Buy
-,
-Buy More
-, or
-Trade > Buy
-.
-On the trade details screen, choose
+Choose
 Cash
-in the payment selector above the number pad. It’s usually selected by default.
-Enter the amount.
-Check the token you’re buying, the amount you're spending, and the amount you’re quoted to receive on this screen.
-Tap the information
-(i)
-icon next to the quote to open
-Details
-. Review
-Pricing
-,
-Price Impact
-, and
-Fee
-. To change available settings, tap
-Slippage
-or
-Provider
-. See
-swap settings
-.
-Close
-Details
-, then drag
-Slide to buy
-to the right to confirm.
-When you tap
+as your payment method. If you tap
 Max
-to sell Cash for an
+to buy an
 unverified token
-, the amount is little lower so there's enough Cash left for fees.
+, Phantom sets aside a little Cash for fees.
+To schedule
+recurring buys
+of a token, tap
+Market
+, then choose
+Recurring
+. Only Solana tokens support recurring buys, and only when you pay with your Cash balance.
 Browser extension
 #
-On the
+On
 Home
-tab, click
+, click
 Swap
 .
-In
+Under
 You Pay
-, choose the token you want to pay with.
-In
+, choose the token you want to spend. Under
 You Receive
-, choose the token you want to receive.
-Enter the amount.
-Check the token you're paying with, the amount you're paying, and the amount you're quoted to receive.
-Review the fees and price impact. Price impact is how much your own trade affects the price. To change slippage, open
-swap settings
-.
+, choose the token you want to get.
+Enter the amount you want to spend.
+Review the estimated amount you’ll receive, the fees and the price impact.
 Confirm the swap.
-After the transaction confirms, tokens appear in your portfolio.
+Pay with SOL and receive USDC.
+When your swap is complete, you’ll see the tokens in your portfolio. To check the status of a swap on either device, open
+History
+and select the swap.
 Fees
 #
+Check the fees in your quote before you confirm. The amount you’ll receive already reflects fees and price impact.
+Action
 Fee
-Description
-Phantom fee
-0.85%, applies to most swaps. Some flows, such as deposits to your perps balance, and swaps from
+Swap tokens on the same network
+0.85% Phantom fee on most swaps + network fee
+Swap tokens across networks
+0.85% Phantom fee on most swaps + network fees + bridge fee
+Swap
 USDC
 ,
 USDT
 ,
 USDG
-,
+or
 PYUSD
-into your Cash account, do not carry this fee.
-Network fee
-Varies, and may be sponsored if the swap is gasless. On cross-chain swaps, the network fee includes the bridge provider's charge¹. To compare bridge fees across providers, open
-swap settings
-, then select
-Provider
-before you confirm.
-¹ If you swap from the
-Trade
-screen, the bridge provider's fee is shown as a separate
+on Solana into your Cash account
+No Phantom fee
+Swap Cash for USDC on Solana
+No Phantom fee
+Network fees vary. On a gasless swap, the network fee may be covered for you or paid from the token you spend. For details about swaps into and out of your Cash account, see
+Cash fees
+.
+For cross-chain swaps, the network fee includes the bridge fee unless you see a separate
 Cross Chain Swap Fee
-line.
+. If you see
+Provider
+, select it to compare fees.
+Price impact is how much your swap changes the token’s price. If it’s high, try a smaller amount and compare quotes. Your
+slippage tolerance
+limits how far the price can move against you before the swap fails.
 Troubleshooting
 #
-Choose the section that matches what you see. Before trying another swap, check whether the original transaction was submitted.
-Open
+Before you try again, open
 History
-, select the swap, and review its status. If a transaction exists, use the blockchain explorer option to check it.
-Pending: Wait for confirmation. For swaps between networks, see
-Cross-chain swap stuck or taking a long time
+and select the swap. If you see a link to a blockchain explorer, use it to check the transaction status. This can help you avoid making the same swap twice.
+Pending. Wait for confirmation, even if Phantom showed an error. If you swapped between networks,
+check both transactions
 .
-Completed, but tokens are missing: Check the destination account and network. For Bitcoin, see
-Bitcoin swap completed, but BTC is missing
-.
-Failed or no transaction was submitted: Follow the section matching your error. If the explorer still shows the transaction as pending, don’t treat it as a completed failure.
+Completed, but you don’t see your tokens. Check the account and network where you expected to receive them. For a cross-chain swap, check that the
+destination transaction
+also completed.
+Failed or never submitted. Find the message or issue below and follow the steps before trying again.
 Why less BTC is available to sell
 #
-When you sell or swap Bitcoin, Phantom sets aside part of your BTC balance to cover the estimated Bitcoin network fee. This reduces the amount available to sell compared with your total BTC balance.
-The amount set aside varies with the estimated network fee. You pay the network fee in BTC in addition to the BTC you swap. Phantom does not receive this network fee.
-Review the available amount and network fee before confirming. If you manually enter an amount close to your total balance and cannot get a quote, try a smaller amount that leaves enough BTC for the fee.
+When you sell or swap Bitcoin, Phantom sets aside enough BTC to cover the estimated Bitcoin network fee. You pay this fee to the network in addition to the amount you swap. If you can’t get a quote for your full balance, try a smaller amount.
 If you can’t swap Bitcoin while a transaction is pending
 #
-If Phantom says a Bitcoin transaction is pending when you try to swap BTC, wait for the earlier transaction to confirm. Then try the swap again.
-If the earlier transaction stays pending, see
-Fix a stuck or pending Bitcoin transaction in Phantom
+Wait for your earlier Bitcoin transaction to confirm, then try again. If it stays pending,
+check the transaction on the Bitcoin network
 .
 “Insufficient funds” or “Not enough SOL/ETH/POL”
 #
-You may have enough of the token you want to swap but not enough of the network’s native token to pay the transaction fee.
-Check the native-token balance on the network you’re using. For example, ETH on Ethereum and ETH on Base are separate balances. ETH on Ethereum cannot pay a Base network fee.
-If you’re swapping the native token itself, reduce the amount so enough remains for the fee.
+Check that you have enough of the native token on the network you’re using. For example, to pay a fee on Base, you need ETH on Base. You can’t use ETH on Ethereum to pay that fee.
+If you’re swapping the native token itself, reduce the amount so you have enough left for the fee. For Bitcoin, see
+why less BTC is available to sell
+.
 “No quotes available” or “Quote unavailable”
 #
-Phantom may be unable to find a supported route for the token pair or amount. This can happen when liquidity (the tokens available for trading) is too low.
-If the swap hasn't been submitted, follow these steps:
-If the network fee is paid from the token you’re selling, leave enough of that token to cover the fee. For BTC, see
-Why less BTC is available to sell
-.
+Phantom couldn’t find a way to swap those tokens for the amount you entered. There may be too few tokens available to trade.
+Try a smaller amount and leave enough for the network fee.
 Wait a few minutes, then request a new quote.
-Check whether the token has an active trading pool. See
-Unable to swap a token due to low liquidity
+Check whether the token has enough liquidity
 .
-For a cross-chain swap, an intermediate token such as USDC, ETH, or SOL may provide another route. Each additional swap can add fees and price impact, and a route is not guaranteed.
+If you’re swapping between networks, you may be able to swap for USDC, ETH or SOL first. Each swap can add fees and affect the price, and the second swap could still fail.
 Swap simulation failed
 #
-Phantom checks a proposed transaction before submitting it. If that check fails, the swap cannot proceed as proposed.
-Possible causes include insufficient liquidity, token trading restrictions, or slippage settings that don’t allow the swap to complete.
-Try a smaller amount and check your slippage setting. Auto is suitable for most swaps. Increasing slippage tolerance allows a worse execution price, so review what you’re willing to accept before changing it. See
-Adjust swap settings
-.
-A simulation failure alone does not establish that a token is malicious. If it continues, contact Phantom Support.
+Phantom checks whether your swap is likely to succeed before submitting it. The check can fail if there’s too little liquidity, the token restricts trading or the price changes more than you allow. This message alone doesn’t mean the token is malicious.
+Try a smaller amount. If you changed your
+slippage tolerance
+, try
+Auto
+. A higher tolerance lets your swap go through at a worse price.
 Swap failed after loading
 #
-Check
+Your swap may still be pending even if you see an error. Check
 History
-and the blockchain explorer before retrying. A transaction may still be pending even if the app displays an error.
-If no transaction was submitted, or the explorer confirms it failed, try a smaller amount or request a fresh quote after a few minutes.
-If the source transaction of a cross-chain swap completed, see
-Cross-chain swap stuck or taking a long time
-before starting another swap.
+and the blockchain explorer. If the swap failed or was never submitted, try a smaller amount or request a new quote after a few minutes.
+If the first transaction of a cross-chain swap went through,
+check the other network
+before you try again.
 Price impact too high or received less than expected
 #
-Price impact is how much your own trade affects the price. Larger trades and lower-liquidity tokens usually have higher price impact.
-Before confirming, check the amount you're quoted to receive and the price impact. A smaller trade or a token with more liquidity may reduce price impact.
-If a completed swap returned significantly less than expected, review its transaction details and, for a cross-chain swap, both networks' explorer records.
+A large swap or a token with low liquidity can cause high price impact. Try a smaller amount and compare quotes. Raising your slippage tolerance won’t reduce price impact.
+If your swap is complete, check the transaction details in
+History
+. For a cross-chain swap, check the transactions on both networks.
 Cross-chain swap stuck or taking a long time
 #
-Swaps between networks require blockchain confirmations and bridge processing. Bitcoin swaps can take longer because they also depend on Bitcoin network confirmations. The on-screen countdown is an estimate, not a guaranteed completion time.
-Phantom uses several bridge providers, including LI.FI, Relay, deBridge, and Garden. The tracking tool depends on the provider handling your swap.
+A cross-chain swap needs time to confirm on both networks. A bridge provider such as LI.FI, Mayan, Relay, deBridge or Garden moves your funds between them. The time you see is an estimate. Swaps involving Bitcoin can take longer.
 Open the swap in
 History
-and check the source and destination transactions using the available blockchain explorer links.
+. Use the explorer links to check the transaction on each network. The tracking options depend on your bridge provider.
 What you find
 What to do
-Source transaction is pending.
-Wait for confirmation. Don’t submit the swap again.
-Source transaction completed. Bridge is processing.
-Wait for bridge processing. Don’t submit the swap again.
-Destination transaction completed. Tokens are missing in Phantom.
-Check the destination account and network, then close and reopen Phantom.
-Source transaction completed. Bridge is stalled or failed.
+The first transaction is pending.
+Wait for it to confirm. Don’t submit another swap.
+The first transaction confirmed and the bridge is still processing your swap.
+Wait for the bridge to finish. Don’t submit another swap.
+The transaction on the destination network confirmed, but you don’t see your tokens.
+Check the account and network you chose, then close and reopen Phantom.
+The bridge stalled or failed, or you can’t tell whether the swap went through.
 Contact Phantom Support.
-If you cannot determine the swap’s status, contact Phantom Support before retrying.
 Cash was deducted, but BTC hasn’t arrived
 #
-When you buy Bitcoin with your Cash balance, Cash is deducted immediately. BTC delivery requires processing and confirmation on the Bitcoin network, so the two balances may not update at the same time.
-A successful CASH transaction on Solana confirms the Cash debit. It does not confirm that BTC has reached your Bitcoin wallet.
-To check the swap’s progress, see
-Cross-chain swap stuck or taking a long time
+When you buy Bitcoin with Cash, your Cash balance goes down right away. A confirmed CASH transaction on Solana means you’ve paid for the BTC. You’ll receive it once the transaction on the Bitcoin network confirms.
+Check your swap on both networks
 .
 A token ended up in your Cash account
 #
-An unsupported Solana token sent to your Cash address may not appear in your Cash balance.
-For recovery steps, requirements, and help when the recovery option is missing, see
-Recover crypto sent to your Cash account
+If you sent an unsupported Solana token to your Cash address, it may be missing from your balance. Learn how to
+recover unsupported tokens sent to your Cash account
 .
 Token cannot be sold or swapped
 #
-A token may have no usable liquidity or may restrict selling or transfers. A displayed price does not guarantee that you can sell it for that value.
-Low liquidity: See
-Unable to swap a token due to low liquidity
+Even if you see a price in Phantom, you may not be able to sell the token at that price.
+Check the token’s liquidity
+. If there are too few tokens available to trade, you may not get a quote.
+If a
+Solana token is frozen
+, you can’t send, sell or swap it. Phantom can’t unfreeze it.
+If you don’t recognize the token, avoid its links and instructions for claiming it. You can
+report it as spam
 .
-Frozen token: A frozen Solana token cannot be sent, sold, or swapped. Phantom cannot unfreeze it. See
-What are frozen tokens on Solana?
-Malicious or unfamiliar token: Avoid links or claim instructions associated with it. See
-Report a token or collectible as spam
-.
-Changing swap settings cannot remove a token’s contract restrictions.
+Changing your swap settings won’t remove restrictions built into a token.
 Watch-only address
 #
 A wallet restored from a device backup may have an expired sign-in session.
