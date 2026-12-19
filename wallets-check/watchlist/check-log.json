@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "cohort": "watchlist",
-  "started_at": "2026-12-19T11:59:06+00:00",
-  "last_check": "2026-12-19T11:59:51+00:00",
+  "started_at": "2026-12-19T16:57:33+00:00",
+  "last_check": "2026-12-19T16:58:14+00:00",
   "last_success": "2026-11-28T03:53:05+00:00",
   "expected": 14,
   "configured": 11,
@@ -16,7 +16,7 @@
     "provider": "github_actions",
     "cron": "7 * * * *",
     "interval_minutes": 60,
-    "run_url": "https://github.com/kkweb3345678/trader-leaderboard/actions/runs/50484463768"
+    "run_url": "https://github.com/kkweb3345678/trader-leaderboard/actions/runs/50514007376"
   },
   "results": [
     {
