@@ -97,6 +97,13 @@ The trade qualified for the program and took place within the applicable rebate 
 If you’re the referrer, your friend funded their wallet and completed their first eligible trade.
 You’ve met the applicable payout threshold and completed any requested verification.
 Referrers won’t earn a fee share on trades where Phantom receives no net trading fee.
+FAQ
+#
+Are rewards taxable?
+#
+Referral rewards may count as taxable income depending on where you live and how much you earn. See
+Tax reporting for Phantom rewards
+.
 Participation is subject to the
 Phantom Referral Program Terms and Conditions
 .
