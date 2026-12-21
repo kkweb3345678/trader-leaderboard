@@ -1,178 +1,222 @@
 {
-  "updated_at": "2026-12-14T12:08:47+00:00",
+  "updated_at": "2026-12-21T03:45:05+00:00",
   "wallets": [
     {
-      "address": "DpHVScb3aobwW4mRN4HvjNgKeLVVbpeNqRoQvXgNecSR",
-      "snapshot_date": "2026-12-14T20:08:15+08:00",
+      "address": "DRRJURnjScmsGcvnXgHB6WBdxVM5deK5kbcCKT5G5Ha2",
+      "snapshot_date": "2026-12-21T11:44:41+08:00",
       "tokens": [
         {
           "symbol": "SOL",
-          "value_usd": 0.8212083785365805,
-          "pct": 100.04385854811828
+          "value_usd": 0.14937980040652366,
+          "pct": 70.32291619620568
+        },
+        {
+          "symbol": "USDC",
+          "value_usd": 0.06304664956,
+          "pct": 29.68021272885436
+        }
+      ]
+    },
+    {
+      "address": "3CoMWmUkAQHttvj1XrMrN9GQhMxoNsSmMyEQw1GSqsDw",
+      "snapshot_date": "2026-12-21T11:44:43+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 162.95434666684199,
+          "pct": 98.11162998701076
+        },
+        {
+          "symbol": "USDC",
+          "value_usd": 3.08218810626,
+          "pct": 1.8557252704034723
+        }
+      ]
+    },
+    {
+      "address": "7XvB6ZYZmsmqanauVtkHsMLq36sG8kA4TYzwvygXfL6i",
+      "snapshot_date": "2026-12-21T11:44:45+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 15.294603561479343,
+          "pct": 63.25697025586091
+        },
+        {
+          "symbol": "USDC",
+          "value_usd": 8.88516138302,
+          "pct": 36.74815022599102
+        }
+      ]
+    },
+    {
+      "address": "5TFhjuPGJeaQucvi7rCwSpC7w4M365Pzf73WN2zMG2Pe",
+      "snapshot_date": "2026-12-21T11:44:48+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 17.365272806324814,
+          "pct": 99.27153543677251
+        },
+        {
+          "symbol": "AAPLx",
+          "value_usd": 0.0859232462441834,
+          "pct": 0.49119485075208646
+        },
+        {
+          "symbol": "NEURALINK",
+          "value_usd": 0.023104431512773752,
+          "pct": 0.1320804122830376
+        },
+        {
+          "symbol": "ANTHROPIC",
+          "value_usd": 0.008370509638021393,
+          "pct": 0.04785144197976752
+        },
+        {
+          "symbol": "MEMEVIRUS",
+          "value_usd": 0.002652525913996852,
+          "pct": 0.015163615521916179
+        }
+      ]
+    },
+    {
+      "address": "KdquiG3r1zdA8nAzfm3DDui6SqMjzUih6dxSHrW88ry",
+      "snapshot_date": "2026-12-21T11:44:50+08:00",
+      "tokens": []
+    },
+    {
+      "address": "GzvPn71HmPPwFBDWp8g7dpG45o3UFrBxsNRUhEQqZqTF",
+      "snapshot_date": "2026-12-21T11:44:52+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 219.7807550195178,
+          "pct": 95.15981013109797
+        },
+        {
+          "symbol": "SANTAHAT",
+          "value_usd": 6.121402936775522,
+          "pct": 2.6504210577844898
+        },
+        {
+          "symbol": "TA",
+          "value_usd": 5.057382183659818,
+          "pct": 2.1897255213029334
+        },
+        {
+          "symbol": "USDC",
+          "value_usd": 9.9982e-05,
+          "pct": 4.328981459583445e-05
+        }
+      ]
+    },
+    {
+      "address": "D22pD3U7hiFE4AutELGbYxH8gC5i3JxuQDXomR6ZiGXP",
+      "snapshot_date": "2026-12-21T11:44:54+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 94.69619724704933,
+          "pct": 90.35106488870592
+        },
+        {
+          "symbol": "stonks",
+          "value_usd": 9.55563704590019,
+          "pct": 9.117176907692055
+        },
+        {
+          "symbol": "USDC",
+          "value_usd": 0.5335249482200001,
+          "pct": 0.5090441709143787
+        },
+        {
+          "symbol": "1B",
+          "value_usd": 0.022995048787660077,
+          "pct": 0.02193992161810459
         },
         {
           "symbol": "Snowball",
-          "value_usd": 0.00010110516839757335,
-          "pct": 0.012317155340859615
+          "value_usd": 0.0006039712897321456,
+          "pct": 0.0005762580840193648
         }
       ]
     },
     {
-      "address": "7FLVBYpdyw8oXjzRSjAGKwfzumE5GjY6y9WM5xqMFoXE",
-      "snapshot_date": "2026-12-14T20:08:17+08:00",
+      "address": "CNr6JwNaGKLrPStU5a874DM2ndMwJkVmWjrSiXUK2jGi",
+      "snapshot_date": "2026-12-21T11:44:56+08:00",
       "tokens": [
         {
           "symbol": "SOL",
-          "value_usd": 0.2849844501781704,
-          "pct": 75.43056141609111
-        },
-        {
-          "symbol": "SOL",
-          "value_usd": 0.09282587607160413,
-          "pct": 24.56943858390888
-        }
-      ]
-    },
-    {
-      "address": "2bGHxSg5KTSrpFc4gp2qw3YnFUG86rsaazAPc3AZ9p2Q",
-      "snapshot_date": "2026-12-14T20:08:20+08:00",
-      "tokens": [
-        {
-          "symbol": "SOL",
-          "value_usd": 7.368189611864973,
-          "pct": 36.68026156658257
+          "value_usd": 25.573702010371047,
+          "pct": 99.5263084743992
         },
         {
           "symbol": "USDC",
-          "value_usd": 6.43011297663,
-          "pct": 32.01033609472583
+          "value_usd": 0.12137514854,
+          "pct": 0.4723610398611506
         },
         {
           "symbol": "USDT",
-          "value_usd": 6.29244635444652,
-          "pct": 31.325005236444646
+          "value_usd": 0.0024119783280970525,
+          "pct": 0.009386802857810806
         }
       ]
     },
     {
-      "address": "CLW2oTbXrj1v68rYKB96B7uBMDC5gZ8AorEZGN9Zp1yY",
-      "snapshot_date": "2026-12-14T20:08:24+08:00",
+      "address": "3k3EA9y7DxE3oPYZnmQFzrkmaFsmiTa4KDBVwZY7tQt8",
+      "snapshot_date": "2026-12-21T11:44:59+08:00",
+      "tokens": [
+        {
+          "symbol": "SOL",
+          "value_usd": 1349.3269788605514,
+          "pct": 42.02722479736739
+        },
+        {
+          "symbol": "2028",
+          "value_usd": 464.32301071651995,
+          "pct": 14.462178445770439
+        },
+        {
+          "symbol": "火山羊",
+          "value_usd": 237.3549023899848,
+          "pct": 7.392846949465766
+        },
+        {
+          "symbol": "GEM",
+          "value_usd": 132.1094976123565,
+          "pct": 4.114788810278119
+        },
+        {
+          "symbol": "s/acc",
+          "value_usd": 107.26201721082585,
+          "pct": 3.3408691741606
+        }
+      ]
+    },
+    {
+      "address": "4vUFufp4Smj71HafZcxwmMWdN8LLmwp1LDdemT1EY8Ei",
+      "snapshot_date": "2026-12-21T11:45:01+08:00",
       "tokens": [
         {
           "symbol": "USDC",
-          "value_usd": 0.0998170221,
-          "pct": 72.92145001009949
+          "value_usd": 38.523973436380004,
+          "pct": 93.21858487823529
         },
         {
           "symbol": "SOL",
-          "value_usd": 0.0370699166638153,
-          "pct": 27.08147386094943
-        }
-      ]
-    },
-    {
-      "address": "8vuSHoeUdTFmvhUiUd7KFo4qqKKnPUwZxbQjtLpWwEDs",
-      "snapshot_date": "2026-12-14T20:08:26+08:00",
-      "tokens": [
-        {
-          "symbol": "SOL",
-          "value_usd": 233.2969349963455,
-          "pct": 50.986251656355044
-        },
-        {
-          "symbol": "WEIGHTS",
-          "value_usd": 192.73496758398417,
-          "pct": 42.12157163732297
-        },
-        {
-          "symbol": "ANT",
-          "value_usd": 23.8797210730801,
-          "pct": 5.218831821063997
-        },
-        {
-          "symbol": "USDC",
-          "value_usd": 3.6514592485799997,
-          "pct": 0.7980139994721375
-        },
-        {
-          "symbol": "COGE",
-          "value_usd": 1.3201278919795415e-08,
-          "pct": 2.885094607869441e-09
-        }
-      ]
-    },
-    {
-      "address": "GCCngSeCHShsmqwbYBkbsCfDptJnXaSdcZmL56PTJepp",
-      "snapshot_date": "2026-12-14T20:08:31+08:00",
-      "tokens": [
-        {
-          "symbol": "EASY",
-          "value_usd": 0.2740810105981963,
-          "pct": 51.69076255428497
-        },
-        {
-          "symbol": "SOL",
-          "value_usd": 0.25612274654931994,
-          "pct": 48.30389397549651
-        }
-      ]
-    },
-    {
-      "address": "7ncGa8Y9pBeMzCcMSPdw7KGVTnSb3SCmngArpuPkuf6M",
-      "snapshot_date": "2026-12-14T20:08:33+08:00",
-      "tokens": [
-        {
-          "symbol": "SOL",
-          "value_usd": 0.5700950365143893,
-          "pct": 100.01079773861608
-        }
-      ]
-    },
-    {
-      "address": "Csj6zxbjJLsmGXApmRndw5NUqHjn6YGiXuzTBnSq1cDn",
-      "snapshot_date": "2026-12-14T20:08:35+08:00",
-      "tokens": [
-        {
-          "symbol": "SOL",
-          "value_usd": 13395.495182424793,
-          "pct": 72.75445230708522
+          "value_usd": 2.237796912401249,
+          "pct": 5.414920705503702
         },
         {
           "symbol": "USDT",
-          "value_usd": 5008.339317090219,
-          "pct": 27.20160613853334
+          "value_usd": 0.5080953618081264,
+          "pct": 1.22946639160073
         },
         {
-          "symbol": "USDC",
-          "value_usd": 8.32203499479,
-          "pct": 0.04519915761835574
-        }
-      ]
-    },
-    {
-      "address": "6ykZ7R6KPuEbfUWNwM7wZvvvozYLYFiKQePH1LcapfuY",
-      "snapshot_date": "2026-12-14T20:08:40+08:00",
-      "tokens": [
-        {
-          "symbol": "SOL",
-          "value_usd": 51.150793967972646,
-          "pct": 91.51499148757682
-        },
-        {
-          "symbol": "FRONTIER",
-          "value_usd": 4.743439627923151,
-          "pct": 8.486590402546337
-        }
-      ]
-    },
-    {
-      "address": "Fvg7nexyiy9PtXrEfdrfHX55gzUxnXZC8UbhgtT9sB6e",
-      "snapshot_date": "2026-12-14T20:08:42+08:00",
-      "tokens": [
-        {
-          "symbol": "COPPERx",
-          "value_usd": 0.00016418882048382406,
-          "pct": 100.0
+          "symbol": "KM",
+          "value_usd": 0.0572129833358771,
+          "pct": 0.1384414136833565
         }
       ]
     }
