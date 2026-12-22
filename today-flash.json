@@ -1,79 +1,71 @@
 {
- "updated_at": "2026-12-22T21:24:50+08:00",
+ "updated_at": "2026-12-23T06:42:39+08:00",
  "source": "Birdeye",
  "chain": "solana",
  "today": [
   {
-   "address": "3am5PvZgAr9ocNeJRHhF6vT9K45BUyDctkVfJJCn8BtH",
-   "pnl": 87525765.82,
-   "realized": 0,
-   "unrealized": 87525765.82,
-   "volume": 301346.47,
-   "trades": 3
-  },
-  {
    "address": "858mHK3uw4aW3CxqrWdWtBNa9vi1hXiJ97y3RHH2ZwjP",
-   "pnl": 86745306.32,
+   "pnl": 99825898.92,
    "realized": 0,
-   "unrealized": 86745306.32,
+   "unrealized": 99825898.92,
    "volume": 298689.42,
    "trades": 3
   },
   {
-   "address": "H17PWwGgDwWBAdRbgACLDcF8RCupwRDRLLcfp3gpKtwf",
-   "pnl": 7558005.34,
+   "address": "3am5PvZgAr9ocNeJRHhF6vT9K45BUyDctkVfJJCn8BtH",
+   "pnl": 97776411.14,
    "realized": 0,
-   "unrealized": 7558005.34,
-   "volume": 23513.71,
+   "unrealized": 97776411.14,
+   "volume": 301346.47,
    "trades": 3
   },
   {
-   "address": "C5G8wgsikW7j6SZtjtwgxcMuNUEqibVp4UEztA3g5hXs",
-   "pnl": 6003483.34,
+   "address": "7UNmAGeWuv1nJD1eT5atv8LPvuHdU6aRSQsA9HrRBern",
+   "pnl": 92228114.03,
    "realized": 0,
-   "unrealized": 6003483.34,
+   "unrealized": 92228114.03,
+   "volume": 310313.89,
+   "trades": 3
+  },
+  {
+   "address": "8j8Xx4muzLKtBabzyF2XtKDE9YU9UPEdqcA75EUqCe2h",
+   "pnl": 13995949.55,
+   "realized": 0,
+   "unrealized": 13995949.55,
+   "volume": 48109.89,
+   "trades": 7
+  },
+  {
+   "address": "C5G8wgsikW7j6SZtjtwgxcMuNUEqibVp4UEztA3g5hXs",
+   "pnl": 6719226.85,
+   "realized": 0,
+   "unrealized": 6719226.85,
    "volume": 77947.95,
    "trades": 3
   },
   {
-   "address": "4UQygScrkgSuGeYkZi84EWgn2uA4CXnkhLMPDgS1UGyu",
-   "pnl": 4720143.21,
-   "realized": 0,
-   "unrealized": 4720143.21,
-   "volume": 11449.91,
-   "trades": 1
-  },
-  {
-   "address": "HDPFtwErK8AWexJ2Vs6S3JnhvTCTHGYgVa9LS8QkGHoE",
-   "pnl": 4542473.31,
-   "realized": 0,
-   "unrealized": 4542473.31,
-   "volume": 34506.99,
-   "trades": 3
-  },
-  {
    "address": "6qiWU2ufyUHuevc4nwusTB7FRpMQNnPgmrqU7ENha26",
-   "pnl": 4188119.31,
+   "pnl": 5903464.75,
    "realized": 0,
-   "unrealized": 4188119.31,
+   "unrealized": 5903464.75,
    "volume": 65560.95,
    "trades": 3
   },
   {
-   "address": "96KfHcVAyKDnKd9WKr5S8r4fx1iqhSrHi63LkEHQRSwY",
-   "pnl": 3710200.89,
+   "address": "33kywT2CaVfLqniMkKvv4USiuaH5pWw3xd6dX5sYY3yN",
+   "pnl": 5057692.9,
    "realized": 0,
-   "unrealized": 3710200.89,
-   "volume": 60291.38,
-   "trades": 3
+   "unrealized": 5057692.9,
+   "volume": 46436.98,
+   "trades": 4
   },
   {
-   "address": "33kywT2CaVfLqniMkKvv4USiuaH5pWw3xd6dX5sYY3yN",
-   "pnl": 3028694.1,
+   "address": "96KfHcVAyKDnKd9WKr5S8r4fx1iqhSrHi63LkEHQRSwY",
+   "pnl": 4335100.41,
    "realized": 0,
-   "unrealized": 3028694.1,
-   "volume": 23010.34,
-   "trades": 2
+   "unrealized": 4335100.41,
+   "volume": 60291.38,
+   "trades": 3
   },
   {
    "address": "FpnsKHgihof6u1j6Ps8t9LDfeYHGKhczrdLZgid9hmzK",
@@ -85,82 +77,90 @@
   },
   {
    "address": "4LAtD943rWmuJtQRd87RY6tU1bBi9VzX95Qx6ux2gT4W",
-   "pnl": 1209418.49,
+   "pnl": 1358214.44,
    "realized": 0,
-   "unrealized": 1209418.49,
+   "unrealized": 1358214.44,
    "volume": 33126.52,
    "trades": 3
   },
   {
    "address": "FNwhv323MEKAK5JonhKWFjkqCZuMZu3HgvPMquV6dihd",
-   "pnl": 1063346.52,
+   "pnl": 1144213.74,
    "realized": 0,
-   "unrealized": 1063346.52,
+   "unrealized": 1144213.74,
    "volume": 33071.55,
    "trades": 3
   },
   {
-   "address": "3P9GnX5L7S4LWjWCrYWzSYLLLs7Z5BnLfvzQ3XirrNiy",
-   "pnl": 229817.94,
-   "realized": 23224.72,
-   "unrealized": 206593.22,
-   "volume": 87086.65,
-   "trades": 125
+   "address": "7EpVLws4uiS4s9717i65uDUBTTAyHnG7YqaRAp9C76U1",
+   "pnl": 399196.8,
+   "realized": 399196.8,
+   "unrealized": 0.0,
+   "volume": 1198730.56,
+   "trades": 12
+  },
+  {
+   "address": "6Gu3s4cjQ8YGKHZPVCQSjdYCY9jB6iEUUnFoGbUap5s7",
+   "pnl": 112226.11,
+   "realized": 113.46,
+   "unrealized": 112112.65,
+   "volume": 5421.18,
+   "trades": 5
+  },
+  {
+   "address": "AseP9XJvfqPAiJMYmsLfJZg1GkPWnjzgZPNG6i8t8FFs",
+   "pnl": 88867.75,
+   "realized": 41490.34,
+   "unrealized": 47377.41,
+   "volume": 164239.69,
+   "trades": 154
   },
   {
    "address": "CJwYEbD9qDjyn5KQiiugzygWpDr9gRAUEc494LH8pAMU",
-   "pnl": 93735.82,
-   "realized": 0,
-   "unrealized": 93735.82,
-   "volume": 0.57,
-   "trades": 2
+   "pnl": 83727.89,
+   "realized": 0.95,
+   "unrealized": 83726.94,
+   "volume": 6.19,
+   "trades": 26
   },
   {
-   "address": "AQ6M7sStbmidFPeMbkuq1WBqRHitcG1YsfeY2FUW6w46",
-   "pnl": 60192.05,
-   "realized": 0,
-   "unrealized": 60192.05,
-   "volume": 603.82,
-   "trades": 1
+   "address": "E3j8DFAy7MKm5mDwSVaeGUfxxuVDWEkTxKniiF8tC3g5",
+   "pnl": 75802.79,
+   "realized": 33474.16,
+   "unrealized": 42328.62,
+   "volume": 126607.81,
+   "trades": 124
   },
   {
-   "address": "AW3YUT3LTAtyX6QNdMet17y5RtcTsA6sbE7aTGHwgZ3x",
-   "pnl": 60000.87,
-   "realized": 0,
-   "unrealized": 60000.87,
-   "volume": 594.48,
-   "trades": 1
+   "address": "GG5MRWdswfJ4uHXkLK3Uh1eDHxN8YVEiVhPd7LLMyCPQ",
+   "pnl": 68186.6,
+   "realized": 1.42,
+   "unrealized": 68185.17,
+   "volume": 44.5,
+   "trades": 46
   },
   {
-   "address": "GYn1NR8mAwkavDAANiTjCujrBTvigQ5zkEt4aNdoBxgJ",
-   "pnl": 59883.05,
+   "address": "BLuF3NmracYENxFchT5Agy9A9H1LoMvSycjJA6xSU4ao",
+   "pnl": 63676.5,
    "realized": 0,
-   "unrealized": 59883.05,
-   "volume": 605.51,
-   "trades": 1
+   "unrealized": 63676.5,
+   "volume": 1785450.68,
+   "trades": 148
+  },
+  {
+   "address": "6faPk2kNArbSNHkBHEkHxsxapG9y2c3QvXud5fUxmSjv",
+   "pnl": 60402.88,
+   "realized": 0,
+   "unrealized": 60402.88,
+   "volume": 536071.19,
+   "trades": 21
   },
   {
    "address": "CY4oYMDehAXZJWsXpQquBm2SVhY2wVpbxd5BnZBCkQx5",
-   "pnl": 59651.62,
+   "pnl": 60401.7,
    "realized": 0,
-   "unrealized": 59651.62,
+   "unrealized": 60401.7,
    "volume": 600.4,
-   "trades": 1
-  },
-  {
-   "address": "bbPG8xRS31iSwcsrmzepVzSTMBHB3wBQv4soB6Tydps",
-   "pnl": 59276.63,
-   "realized": 0,
-   "unrealized": 59276.63,
-   "volume": 603.98,
-   "trades": 1
-  },
-  {
-   "address": "GrzppGTHfxgtzheneDj9JXQHVVjLSNDYyiepshEnjuWz",
-   "pnl": 58890.52,
-   "realized": 0,
-   "unrealized": 58890.52,
-   "volume": 606.1,
    "trades": 1
   }
  ]
