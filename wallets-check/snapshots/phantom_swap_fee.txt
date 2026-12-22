@@ -14,14 +14,49 @@ network fee
 . For example, you’ll usually need SOL on Solana. If your swap is gasless, you don’t need to hold the native token for the fee.
 Mobile app
 #
+Start from Trade
+#
+Open the Phantom mobile app.
+Open the swap screen.
+If the tabs are at the top of the screen, open the menu in the lower-right corner, then tap
+Trade
+.
+If the tabs are at the bottom, tap the Trade tab. If you see
+Tokens
+and
+Perps
+at the top, tap
+Tokens
+. Then tap
+Trade
+above the tab bar.
+Under
+You Pay
+, choose the token you want to spend. Under
+You Receive
+, choose the token you want to get.
+Enter the amount you want to spend.
+Review the estimated amount you’ll receive, the fees and the price impact.
+Confirm the swap.
+If the
+Trade
+button disappears while you scroll, stop scrolling to see it again. If your wallet has no funds, you’ll see
+Deposit
+instead.
+On iPhone, tap the Trade tab (left), tap Trade in Tokens (center), then choose the tokens to swap (right).
+Start from a token page
+#
 You can start with either token. To swap SOL for USDC, for example, you can sell SOL or buy USDC with SOL.
+Open the Phantom mobile app.
 Open the token you want to buy or sell.
 To buy, tap
 Buy
-,
-Buy More
 or
-Trade > Buy
+Buy More
+. If you see
+Trade
+instead, tap it, then tap
+Buy
 . Choose the token you want to pay with or select
 Cash
 . If you see
@@ -29,8 +64,10 @@ Market
 , leave it selected to buy once.
 To sell, tap
 Sell
-or
-Trade > Sell
+. If you see
+Trade
+instead, tap it, then tap
+Sell
 . Choose the token you want to receive.
 Enter the amount you want to spend or sell.
 Review the estimated amount you’ll receive, the fees and the price impact.
@@ -54,9 +91,8 @@ Recurring
 . Only Solana tokens support recurring buys, and only when you pay with your Cash balance.
 Browser extension
 #
-On
-Home
-, click
+Open the Phantom browser extension.
+On Home, click
 Swap
 .
 Under
@@ -67,7 +103,7 @@ You Receive
 Enter the amount you want to spend.
 Review the estimated amount you’ll receive, the fees and the price impact.
 Confirm the swap.
-Pay with SOL and receive USDC.
+In the browser extension, click Swap on Home (left). This example shows a swap from SOL to USDC (right).
 When your swap is complete, you’ll see the tokens in your portfolio. To check the status of a swap on either device, open
 History
 and select the swap.

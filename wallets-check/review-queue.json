@@ -344,5 +344,15 @@
     "old_hash": "680f2e9b919c4954d202267bfd554757848a59d0ab5d62330f64a72655c7a100",
     "new_hash": "bb8be17b45318e7dc3ced2aac3cf8e915542cd266e044adf51eb8d5852ab5940",
     "status": "pending"
+  },
+  {
+    "time": "2026-12-22T11:25:45+00:00",
+    "wallet_id": "phantom",
+    "dimension": "swap_fee",
+    "url": "https://help.phantom.com/articles/5985106844435",
+    "summary": " #\n+Start from Trade\n+#\n+Open the Phantom mobile app.\n+Open the swap screen.\n+If the tabs are at the top of the screen, open the menu in the lower-right corner, then tap\n+Trade\n+.\n+If the tabs are at the bottom, tap the Trade tab. If you see\n+Tokens\n+and\n+Perps\n+at the top, tap\n+Tokens\n+. Then tap\n+Trade\n+above the tab bar.\n+Under\n+You Pay\n+, choose the token you want to spend. Under\n+You Receive\n+, choose the token you want to get.\n+Enter the amount you want to spend.\n+Review the estimated amou",
+    "old_hash": "9c9dfe0fd676e7dff84faea47ed3b376848bada5505d9a6f8ab4da1b30061a34",
+    "new_hash": "31fe53eaec2b8a409b6b20f48ed1b8537b8c26f1398f8ae9a0db94e45a10ae14",
+    "status": "pending"
   }
 ]
