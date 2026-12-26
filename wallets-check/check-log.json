@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "cohort": "comparison",
-  "started_at": "2026-12-26T09:45:45+00:00",
-  "last_check": "2026-12-26T09:46:54+00:00",
+  "started_at": "2026-12-26T16:16:41+00:00",
+  "last_check": "2026-12-26T16:17:52+00:00",
   "last_success": "2026-11-18T04:13:27+00:00",
   "expected": 18,
   "configured": 17,
@@ -16,7 +16,7 @@
     "provider": "github_actions",
     "cron": "7 * * * *",
     "interval_minutes": 60,
-    "run_url": "https://github.com/kkweb3345678/trader-leaderboard/actions/runs/51930105790"
+    "run_url": "https://github.com/kkweb3345678/trader-leaderboard/actions/runs/51973943986"
   },
   "results": [
     {
