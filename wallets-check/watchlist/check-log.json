@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "cohort": "watchlist",
-  "started_at": "2027-01-01T16:40:21+00:00",
-  "last_check": "2027-01-01T16:41:05+00:00",
+  "started_at": "2027-01-01T22:41:42+00:00",
+  "last_check": "2027-01-01T22:42:25+00:00",
   "last_success": "2026-11-28T03:53:05+00:00",
   "expected": 14,
   "configured": 11,
-  "checked": 8,
-  "failed": 3,
+  "checked": 9,
+  "failed": 2,
   "skipped": 3,
   "changed": 0,
   "baselined": 0,
@@ -16,15 +16,15 @@
     "provider": "github_actions",
     "cron": "7 * * * *",
     "interval_minutes": 60,
-    "run_url": "https://github.com/kkweb3345678/trader-leaderboard/actions/runs/53167287800"
+    "run_url": "https://github.com/kkweb3345678/trader-leaderboard/actions/runs/53210821876"
   },
   "results": [
     {
       "wallet_id": "backpack",
       "dimension": "rewards",
       "url": "https://wallet.backpack.exchange/vip",
-      "status": "failed",
-      "error": "http_500"
+      "status": "unchanged",
+      "final_url": "https://wallet.backpack.exchange/vip"
     },
     {
       "wallet_id": "backpack",
